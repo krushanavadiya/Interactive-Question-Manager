@@ -11,9 +11,9 @@ A React-based application designed to help students and developers organize thei
   - 🗑️ **Delete:** Remove items with a confirmation check.
 - **Drag & Drop:** Reorder topics and questions easily using `@hello-pangea/dnd`.
 - **Dynamic UI:**
-  - Clean, wide-layout interface.
+  - Clean, wide-layout interface (1200px fixed width).
   - Visual cues for folder depth and item counts (e.g., `(5)` items).
-  - "Fixed Layout" system (sidebar never shrinks).
+  - "Fixed Layout" system ensures the interface never shrinks or shifts.
 - **Dark/Light Mode Ready:** Built with clean CSS variables and professionally styled components.
 
 ## 🛠️ Tech Stack
@@ -28,3 +28,4 @@ A React-based application designed to help students and developers organize thei
 1. Clone the repo: `git clone https://github.com/krushanavadiya/Interactive-Question-Manager.git`
 2. Install: `npm install`
 3. Start: `npm start`
+
